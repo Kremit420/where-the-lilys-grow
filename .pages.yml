@@ -146,6 +146,33 @@ content:
                 label: Words on it
                 type: string
 
+  - name: about
+    label: About page
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - name: title
+        label: Page heading
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+      - name: photoAlt
+        label: Photo description
+        description: A few words describing the photo, read aloud to people who use screen readers.
+        type: string
+      - name: tagline
+        label: Line under the photo
+        type: string
+      - name: story
+        label: Your story
+        description: Leave an empty line between paragraphs.
+        type: text
+      - name: customOrders
+        label: Custom orders text
+        type: text
+
   - name: shop
     label: Shop settings
     type: file

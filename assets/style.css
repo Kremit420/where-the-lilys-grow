@@ -219,3 +219,18 @@ p { margin: 0 0 1em; }
 .hero { background:
   radial-gradient(ellipse 45% 60% at 88% 18%, rgba(240, 200, 220, .45), transparent 70%),
   radial-gradient(ellipse 40% 55% at 6% 85%, rgba(214, 200, 236, .40), transparent 70%); }
+
+/* About: one quiet column, her photo in an arched frame */
+.story { max-width: 720px; padding-top: 48px; text-align: center; }
+.story h1 { font-size: clamp(2.8rem, 6vw, 4.2rem); }
+.story-photo { margin: 8px auto 0; width: min(360px, 82%); }
+.story-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+  border-radius: 999px 999px 28px 28px; border: 8px solid var(--paper); box-shadow: 0 18px 40px rgba(74, 26, 60, .14); }
+.story-tagline { font-family: var(--display); color: var(--plum); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2;
+  -webkit-text-stroke: .02em currentColor; margin: .6em auto .8em; text-wrap: balance; }
+.story-text, .story-custom { text-align: left; max-width: 62ch; margin: 0 auto; }
+.story-text p { font-size: 1.1rem; }
+.story-custom { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--line); }
+.story-custom h2 { font-size: 2.2rem; }
+
+a[href^="tel:"] { white-space: nowrap; }

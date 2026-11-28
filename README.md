@@ -22,6 +22,7 @@ Photo tips:
 |---|---|
 | `content/products.json` | Every item. Pages CMS edits this file. |
 | `content/shop.json` | Shop name, email, shipping and the current season. |
+| `content/about.json` | The About page: photo, the line under it, and the story. |
 | `images/` | Uploaded photos. |
 | `.pages.yml` | Decides which fields the Pages CMS editor shows. |
 | `assets/` | Styling (`style.css`), page logic (`site.js`) and placeholder pictures (`mockups.js`). |

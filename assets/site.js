@@ -52,7 +52,7 @@
     });
   }
 
-  var shop, all, seasonKey;
+  var shop, all, seasonKey, about;
 
   function prepare(p) {
     p.id = slug(p.name);
@@ -331,12 +331,30 @@
       else if (k === "contacts") { var c = contactLines(); if (c.length) el.innerHTML = " Or call or text " + c.join(" or ") + "."; }
     });
   };
-  pages.about = pages.shipping;
+  pages.about = function () {
+    pages.shipping();
+    var a = about || {};
+    if (a.title) $("#story-title").textContent = a.title;
+    if (a.photo) {
+      $("#story-img").src = a.photo;
+      $("#story-img").alt = a.photoAlt || "";
+      $("#story-photo").hidden = false;
+    }
+    if (a.tagline) { $("#story-tagline").textContent = a.tagline; $("#story-tagline").hidden = false; }
+    var paras = String(a.story || "").split(/\n\s*\n/).map(function (t) { return t.trim(); }).filter(Boolean);
+    $("#story-text").innerHTML = paras.length
+      ? paras.map(function (t) { return "<p>" + esc(t).replace(/\n/g, "<br>") + "</p>"; }).join("")
+      : '<p class="placeholder-note">This is where your story goes: who Lily is, how the shop began, and what it means to your family. ' +
+        "Write it in the shop login under About page, in your own words.</p>";
+    $("#story-custom").textContent = a.customOrders || "We do custom orders.";
+  };
 
   // ---------- boot ----------
   var page = document.body.getAttribute("data-page");
-  Promise.all([load("content/shop.json"), load("content/products.json")]).then(function (r) {
+  Promise.all([load("content/shop.json"), load("content/products.json"),
+    page === "about" ? load("content/about.json").catch(function () { return {}; }) : null]).then(function (r) {
     shop = r[0] || {};
+    about = r[2] || {};
     shop.name = shop.name || "Where the Lily's Grow";
     var key = shop.season && shop.season.key;
     seasonKey = key && key !== "off" && SEASONS[key] ? key : "";
