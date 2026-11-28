@@ -75,8 +75,8 @@
     var lines = maxChars ? split(text, maxChars) : [String(text)];
     var lh = size * 1.1;
     var y0 = y - (lines.length - 1) * lh / 2;
-    return '<text text-anchor="middle" font-family="' + (family || "Caprasimo, Georgia, serif") +
-      '" font-size="' + size + '" fill="' + fill + '">' +
+    return '<text text-anchor="middle" font-family="' + (family || "Figtree, Arial, sans-serif") +
+      '" font-weight="800" font-size="' + size + '" fill="' + fill + '">' +
       lines.map(function (l, i) { return '<tspan x="' + x + '" y="' + (y0 + i * lh) + '">' + esc(l) + "</tspan>"; }).join("") + "</text>";
   }
 
@@ -129,7 +129,7 @@
         holes +
         word("where the lilys grow", 200, 160, 15, "#D9577F") +
         lily(84, 216, 0.3, "#D9577F", "#7A5A12") +
-        word(m.text, 222, 236, fitSize(m.text, 60, 5), "#22352C", "Figtree, Arial, sans-serif").replace("<text ", '<text font-weight="800" letter-spacing="3" ') +
+        word(m.text, 222, 236, fitSize(m.text, 60, 5), "#22352C", "Figtree, Arial, sans-serif").replace("<text ", '<text letter-spacing="3" ') +
         "</g>";
     },
     necklace: function (c, k, m) {
