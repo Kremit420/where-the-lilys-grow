@@ -6,7 +6,9 @@
     { key: "mugs", name: "Mugs" },
     { key: "cups", name: "Cups & tumblers" },
     { key: "plates", name: "License plates" },
-    { key: "other", name: "Other" }
+    { key: "jewelry", name: "Jewelry" },
+    { key: "memorial", name: "Memorial" },
+    { key: "other", name: "Everything else" }
   ];
   var SEASONS = {
     christmas: "Christmas", valentines: "Valentine's Day", easter: "Easter", "mothers-day": "Mother's Day",
@@ -30,7 +32,7 @@
   }
   function catName(key) {
     for (var i = 0; i < CATEGORIES.length; i++) if (CATEGORIES[i].key === key) return CATEGORIES[i].name;
-    return "Other";
+    return "Everything else";
   }
   function asList(v) { return Array.isArray(v) ? v.filter(function (x) { return x !== "" && x != null; }) : []; }
 
@@ -102,7 +104,7 @@
     if (shop.facebook) social.push('<a href="' + esc(shop.facebook) + '">Facebook</a>');
     if (shop.instagram) social.push('<a href="' + esc(shop.instagram) + '">Instagram</a>');
     $("#foot").innerHTML = '<footer class="site-foot"><div class="wrap foot-grid">' +
-      '<div><p class="foot-brand">' + esc(shop.name) + "</p><p>Shirts, hoodies, mugs, cups and plates, made by hand in small batches.</p></div>" +
+      '<div><p class="foot-brand">' + esc(shop.name) + "</p><p>Shirts, mugs, jewelry, keepsakes and more, made by hand in small batches.</p></div>" +
       '<div><p class="foot-head">Questions or custom orders</p><p><a href="mailto:' + esc(shop.email) + '">' + esc(shop.email) + "</a></p>" +
       (social.length ? "<p>" + social.join(" &nbsp; ") + "</p>" : "") + "</div>" +
       '<div><p class="foot-head">Shop</p><p><a href="shop.html">All items</a><br><a href="shipping.html">Shipping & returns</a><br><a href="about.html">About us</a></p></div>' +
@@ -164,7 +166,7 @@
     var items = all.filter(visible);
     var params = new URLSearchParams(location.search);
     var current = params.get("c") || "all";
-    var chips = [{ key: "all", name: "Everything" }];
+    var chips = [{ key: "all", name: "All" }];
     if (seasonKey && items.some(function (p) { return p.season; })) chips.push({ key: "season", name: SEASONS[seasonKey] });
     CATEGORIES.forEach(function (c) {
       if (items.some(function (p) { return p.category === c.key; })) chips.push(c);

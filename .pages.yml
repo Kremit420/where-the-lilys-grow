@@ -41,7 +41,9 @@ content:
                 - { name: mugs, label: Mugs }
                 - { name: cups, label: Cups & tumblers }
                 - { name: plates, label: License plates }
-                - { name: other, label: Other }
+                - { name: jewelry, label: Jewelry }
+                - { name: memorial, label: Memorial }
+                - { name: other, label: Everything else }
           - name: photos
             label: Photos
             description: The first photo is the one shown in the shop. Drag to reorder.
@@ -131,6 +133,10 @@ content:
                     - { name: mug, label: Mug }
                     - { name: tumbler, label: Tumbler }
                     - { name: plate, label: License plate }
+                    - { name: necklace, label: Necklace }
+                    - { name: earrings, label: Earrings }
+                    - { name: ornament, label: Ornament or keepsake }
+                    - { name: tote, label: Tote bag }
               - name: text
                 label: Words on it
                 type: string

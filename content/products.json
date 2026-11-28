@@ -424,6 +424,194 @@
       }
     },
     {
+      "name": "Lily Pendant Necklace",
+      "category": "jewelry",
+      "season": "none",
+      "price": 28,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "#D4D8DC",
+          "photo": ""
+        },
+        {
+          "name": "Gold",
+          "hex": "#E3C278",
+          "photo": ""
+        },
+        {
+          "name": "Rose gold",
+          "hex": "#E8B7A2",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "A round pendant with our lily set under glass, on a fine 18 inch chain.",
+      "details": [
+        "18 in. chain with a 2 in. extender",
+        "Hypoallergenic, nickel-free",
+        "Comes in a gift box"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "necklace",
+        "text": ""
+      }
+    },
+    {
+      "name": "Pressed Flower Earrings",
+      "category": "jewelry",
+      "season": "none",
+      "price": 22,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Blush",
+          "hex": "#F1C9D0",
+          "photo": ""
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        },
+        {
+          "name": "Lavender",
+          "hex": "#CDBFE0",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "Lightweight teardrop earrings with a little lily inside each one.",
+      "details": [
+        "Resin drops, about 1.5 in. long",
+        "Gold-tone hooks, nickel-free"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "earrings",
+        "text": ""
+      }
+    },
+    {
+      "name": "Forever Loved Ornament",
+      "category": "memorial",
+      "season": "none",
+      "price": 24,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Sky",
+          "hex": "#CFE0EC",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "Name and dates (for example: Mary Ann, 1948 - 2024)",
+      "description": "A keepsake ornament to remember someone you love, with their name and dates.",
+      "details": [
+        "Ceramic, 3 in. across",
+        "Ribbon included",
+        "Printed on both sides"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "ornament",
+        "text": "forever loved"
+      }
+    },
+    {
+      "name": "In Loving Memory Tee",
+      "category": "memorial",
+      "season": "none",
+      "price": 26,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Black",
+          "hex": "#2B2B2B",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "Youth S",
+        "Youth M",
+        "Youth L",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "Name and dates to print",
+      "description": "A memorial tee with a name and dates under our lily. Order for the whole family.",
+      "details": [
+        "100% ring-spun cotton",
+        "Unisex fit, true to size",
+        "Message us for group orders"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tee",
+        "text": "in loving memory"
+      }
+    },
+    {
+      "name": "Lily Tote Bag",
+      "category": "other",
+      "season": "none",
+      "price": 20,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "#EFE6D2",
+          "photo": ""
+        },
+        {
+          "name": "Black",
+          "hex": "#2B2B2B",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "A sturdy canvas tote for the market, the library or the beach.",
+      "details": [
+        "Heavy cotton canvas",
+        "15 x 16 in., 22 in. handles"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tote",
+        "text": "where the lilys grow"
+      }
+    },
+    {
       "name": "Holly Jolly Lilys Tee",
       "category": "shirts",
       "season": "christmas",

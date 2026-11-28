@@ -1,4 +1,5 @@
-/* Draws placeholder product pictures (shirt, hoodie, mug, tumbler, plate) as SVG
+/* Draws placeholder product pictures (shirt, hoodie, mug, tumbler, plate,
+   necklace, earrings, ornament, tote bag) as SVG
    in the item's colour. Real photos replace these automatically. */
 (function () {
   function luminance(hex) {
@@ -130,6 +131,41 @@
         lily(84, 216, 0.3, "#D9577F", "#7A5A12") +
         word(m.text, 222, 236, fitSize(m.text, 60, 5), "#22352C", "Figtree, Arial, sans-serif").replace("<text ", '<text font-weight="800" letter-spacing="3" ') +
         "</g>";
+    },
+    necklace: function (c, k, m) {
+      var metal = shade(c, -0.18);
+      return '<path d="M92 24C92 176 156 206 200 206S308 176 308 24" fill="none" stroke="' + metal + '" stroke-width="5" stroke-dasharray="7 5" stroke-linecap="round"/>' +
+        '<rect x="191" y="200" width="18" height="26" rx="7" fill="' + c + '" stroke="' + metal + '" stroke-width="3"/>' +
+        '<circle cx="200" cy="282" r="62" fill="' + c + '" stroke="' + metal + '" stroke-width="4"/>' +
+        '<circle cx="200" cy="282" r="47" fill="#FFFDF8"/>' +
+        lily(200, 282, 0.6, "#D9577F", "#7A5A12") +
+        word(m.text, 200, 378, 18, "#22352C", null, 24);
+    },
+    earrings: function (c, k, m) {
+      return [138, 262].map(function (x) {
+        return '<path d="M' + (x + 4) + " 96C" + (x - 26) + " 92 " + (x - 24) + " 44 " + x + " 44S" + (x + 22) + " 66 " + x + ' 74" fill="none" stroke="#C9A24A" stroke-width="5" stroke-linecap="round"/>' +
+          '<line x1="' + x + '" y1="74" x2="' + x + '" y2="134" stroke="#C9A24A" stroke-width="4"/>' +
+          '<circle cx="' + x + '" cy="134" r="7" fill="#C9A24A"/>' +
+          '<path d="M' + x + " 140C" + (x + 54) + " 196 " + (x + 54) + " 300 " + x + " 300S" + (x - 54) + " 196 " + x + ' 140Z" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3"/>' +
+          lily(x, 236, 0.52, k.petal, k.heart);
+      }).join("") + word(m.text, 200, 362, 18, "#22352C", null, 24);
+    },
+    ornament: function (c, k, m) {
+      return '<path d="M200 22V64" stroke="#B03A64" stroke-width="4"/>' +
+        '<circle cx="200" cy="74" r="12" fill="none" stroke="#C9A24A" stroke-width="5"/>' +
+        '<rect x="174" y="84" width="52" height="26" rx="6" fill="#C9A24A"/>' +
+        '<circle cx="200" cy="238" r="134" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3"/>' +
+        '<circle cx="200" cy="238" r="118" fill="none" stroke="' + k.line + '" stroke-width="3"/>' +
+        lily(200, 192, 0.5, k.petal, k.heart) +
+        word(m.text, 200, 284, fitSize(m.text, 30, 10), k.text, null, 10);
+    },
+    tote: function (c, k, m) {
+      return '<path d="M146 150C146 52 254 52 254 150" fill="none" stroke="' + k.edge + '" stroke-width="14" stroke-linecap="round"/>' +
+        '<path d="M146 150C146 52 254 52 254 150" fill="none" stroke="' + c + '" stroke-width="8" stroke-linecap="round"/>' +
+        '<path d="M98 140H302L316 354H84Z" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3" stroke-linejoin="round"/>' +
+        '<path d="M98 164H302" stroke="' + k.line + '" stroke-width="3"/>' +
+        lily(200, 232, 0.66, k.petal, k.heart) +
+        word(m.text, 200, 314, fitSize(m.text, 21, 13), k.text, null, 13);
     }
   };
 
