@@ -41,6 +41,8 @@ content:
                 - { name: mugs, label: Mugs }
                 - { name: cups, label: Cups & tumblers }
                 - { name: plates, label: License plates }
+                - { name: flags, label: Flags }
+                - { name: keychains, label: Key chains }
                 - { name: jewelry, label: Jewelry }
                 - { name: memorial, label: Memorial }
                 - { name: other, label: Everything else }
@@ -137,6 +139,9 @@ content:
                     - { name: earrings, label: Earrings }
                     - { name: ornament, label: Ornament or keepsake }
                     - { name: tote, label: Tote bag }
+                    - { name: flag, label: Flag }
+                    - { name: keychain, label: Key chain }
+                    - { name: sippy, label: Sippy cup }
               - name: text
                 label: Words on it
                 type: string
@@ -157,8 +162,24 @@ content:
       - name: email
         label: Email for orders and questions
         type: string
+      - name: contacts
+        label: People to call or text
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: phone
+            label: Phone number
+            type: string
       - name: facebook
         label: Facebook page link
+        description: Open the Facebook page, tap Share, then Copy link, and paste it here.
+        type: string
+      - name: facebookName
+        label: Facebook page name
+        description: Shown next to the Facebook link, like "@Where the Lily's Grow".
         type: string
       - name: instagram
         label: Instagram link

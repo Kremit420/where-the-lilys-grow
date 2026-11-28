@@ -127,7 +127,7 @@
       return '<g transform="rotate(-4 200 200)"><rect x="40" y="118" width="320" height="164" rx="16" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3"/>' +
         '<rect x="52" y="130" width="296" height="140" rx="10" fill="none" stroke="#D9577F" stroke-width="3"/>' +
         holes +
-        word("where the lilys grow", 200, 160, 15, "#D9577F") +
+        word("where the lily's grow", 200, 160, 15, "#D9577F") +
         lily(84, 216, 0.3, "#D9577F", "#7A5A12") +
         word(m.text, 222, 236, fitSize(m.text, 60, 5), "#22352C", "Figtree, Arial, sans-serif").replace("<text ", '<text letter-spacing="3" ') +
         "</g>";
@@ -166,6 +166,34 @@
         '<path d="M98 164H302" stroke="' + k.line + '" stroke-width="3"/>' +
         lily(200, 232, 0.66, k.petal, k.heart) +
         word(m.text, 200, 314, fitSize(m.text, 21, 13), k.text, null, 13);
+    },
+    flag: function (c, k, m) {
+      return '<path d="M112 46V384M112 384 96 396M112 384 128 396" stroke="#3A3F3C" stroke-width="7" stroke-linecap="round"/>' +
+        '<path d="M108 54H306" stroke="#3A3F3C" stroke-width="7" stroke-linecap="round"/>' +
+        '<path d="M126 60H292V318L209 290 126 318Z" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3" stroke-linejoin="round"/>' +
+        '<path d="M126 74H292" stroke="' + k.line + '" stroke-width="3"/>' +
+        lily(209, 158, 0.66, k.petal, k.heart) +
+        word(m.text, 209, 242, fitSize(m.text, 26, 10), k.text, null, 10);
+    },
+    keychain: function (c, k, m) {
+      return '<circle cx="200" cy="78" r="40" fill="none" stroke="#AEB5BB" stroke-width="8"/>' +
+        '<circle cx="200" cy="130" r="11" fill="none" stroke="#AEB5BB" stroke-width="6"/>' +
+        '<rect x="118" y="142" width="164" height="216" rx="46" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3"/>' +
+        '<circle cx="200" cy="166" r="9" fill="#E7EFE6" stroke="' + k.edge + '" stroke-width="2"/>' +
+        lily(200, 232, 0.56, k.petal, k.heart) +
+        word(m.text, 200, 312, fitSize(m.text, 30, 7), k.text, null, 7);
+    },
+    sippy: function (c, k, m) {
+      var handle = function (d) {
+        return '<path d="' + d + '" fill="none" stroke="' + k.edge + '" stroke-width="22" stroke-linecap="round"/>' +
+          '<path d="' + d + '" fill="none" stroke="' + c + '" stroke-width="14" stroke-linecap="round"/>';
+      };
+      return handle("M150 184C96 184 96 268 150 268") + handle("M250 184C304 184 304 268 250 268") +
+        '<path d="M178 112C180 70 220 70 222 112Z" fill="' + shade(c, -0.2) + '" stroke="' + k.edge + '" stroke-width="3"/>' +
+        '<rect x="134" y="108" width="132" height="34" rx="12" fill="' + shade(c, -0.14) + '" stroke="' + k.edge + '" stroke-width="3"/>' +
+        '<path d="M144 142H256L248 336C247 350 238 358 224 358H176C162 358 153 350 152 336Z" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3"/>' +
+        lily(200, 214, 0.5, k.petal, k.heart) +
+        word(m.text, 200, 298, fitSize(m.text, 28, 7), k.text, null, 7);
     }
   };
 

@@ -129,7 +129,8 @@ p { margin: 0 0 1em; }
 .season .card { color: var(--moss); }
 .season .btn-light { margin-top: 8px; }
 
-.cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.cats { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 14px; }
+@media (max-width: 860px) { .cats { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 640px) { .cats { grid-template-columns: repeat(2, 1fr); } }
 .cat { background: var(--paper); border-radius: 20px; padding: 14px 14px 16px; text-decoration: none; color: var(--moss); display: flex; flex-direction: column; gap: 2px; font-weight: 700; border: 2px solid transparent; }
 .cat:hover { border-color: var(--leaf); }
@@ -210,3 +211,5 @@ p { margin: 0 0 1em; }
 .placeholder-note { background: var(--paper); border-left: 4px solid var(--pollen); padding: .8em 1em; border-radius: 0 12px 12px 0; font-size: .95rem; }
 
 .load-error { padding-top: 40px; padding-bottom: 40px; }
+.foot-login { float: right; }
+.foot-login a { color: inherit; opacity: .7; }

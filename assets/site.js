@@ -1,4 +1,4 @@
-/* Where the Lilys Grow: loads content/shop.json + content/products.json and builds each page. */
+/* Where the Lily's Grow: loads content/shop.json + content/products.json and builds each page. */
 (function () {
   var CATEGORIES = [
     { key: "shirts", name: "Shirts" },
@@ -6,6 +6,8 @@
     { key: "mugs", name: "Mugs" },
     { key: "cups", name: "Cups & tumblers" },
     { key: "plates", name: "License plates" },
+    { key: "flags", name: "Flags" },
+    { key: "keychains", name: "Key chains" },
     { key: "jewelry", name: "Jewelry" },
     { key: "memorial", name: "Memorial" },
     { key: "other", name: "Everything else" }
@@ -29,6 +31,12 @@
   function money(n) {
     n = Number(n) || 0;
     return "$" + (n % 1 === 0 ? n.toFixed(0) : n.toFixed(2));
+  }
+  function tel(phone) { return "tel:" + String(phone || "").replace(/[^0-9+]/g, ""); }
+  function contactLines() {
+    return asList(shop.contacts).filter(function (c) { return c && c.phone; }).map(function (c) {
+      return esc(c.name) + ' <a href="' + tel(c.phone) + '">' + esc(c.phone) + "</a>";
+    });
   }
   function catName(key) {
     for (var i = 0; i < CATEGORIES.length; i++) if (CATEGORIES[i].key === key) return CATEGORIES[i].name;
@@ -101,14 +109,16 @@
     $("#head").innerHTML = head;
 
     var social = [];
-    if (shop.facebook) social.push('<a href="' + esc(shop.facebook) + '">Facebook</a>');
+    if (shop.facebook) social.push('Facebook <a href="' + esc(shop.facebook) + '">' + esc(shop.facebookName || "page") + "</a>");
     if (shop.instagram) social.push('<a href="' + esc(shop.instagram) + '">Instagram</a>');
     $("#foot").innerHTML = '<footer class="site-foot"><div class="wrap foot-grid">' +
-      '<div><p class="foot-brand">' + esc(shop.name) + "</p><p>Shirts, mugs, jewelry, keepsakes and more, made by hand in small batches.</p></div>" +
-      '<div><p class="foot-head">Questions or custom orders</p><p><a href="mailto:' + esc(shop.email) + '">' + esc(shop.email) + "</a></p>" +
-      (social.length ? "<p>" + social.join(" &nbsp; ") + "</p>" : "") + "</div>" +
+      '<div><p class="foot-brand">' + esc(shop.name) + "</p><p>Custom gifts for the whole family, made by hand.</p></div>" +
+      '<div><p class="foot-head">Questions or custom orders</p>' +
+      (contactLines().length ? "<p>" + contactLines().join("<br>") + "</p>" : "") +
+      '<p><a href="mailto:' + esc(shop.email) + '">' + esc(shop.email) + "</a></p>" +
+      (social.length ? "<p>" + social.join("<br>") + "</p>" : "") + "</div>" +
       '<div><p class="foot-head">Shop</p><p><a href="shop.html">All items</a><br><a href="shipping.html">Shipping & returns</a><br><a href="about.html">About us</a></p></div>' +
-      '</div><div class="wrap foot-small">© ' + new Date().getFullYear() + " " + esc(shop.name) + "</div></footer>";
+      '</div><div class="wrap foot-small">© ' + new Date().getFullYear() + " " + esc(shop.name) + ' <span class="foot-login"><a href="https://app.pagescms.org/" rel="nofollow">Shop login</a></span></div></footer>';
   }
 
   // ---------- pages ----------
@@ -151,6 +161,13 @@
       return '<a class="cat" href="shop.html?c=' + c.key + '"><div class="cat-pic">' + picture(p, p.colors[0]) + "</div>" +
         "<span>" + esc(c.name) + '</span><span class="cat-count">' + inCat.length + (inCat.length === 1 ? " item" : " items") + "</span></a>";
     }).join("");
+    var tiles = $("#cats").children.length, cols = 4;
+    if (tiles <= 5) cols = Math.max(tiles, 1);
+    else if (tiles % 4 === 0) cols = 4;
+    else if (tiles % 5 === 0) cols = 5;
+    else if (tiles % 3 === 0) cols = 3;
+    else cols = tiles % 4 >= tiles % 5 ? 4 : 5;
+    $("#cats").style.setProperty("--cols", cols);
 
     var fav = items.filter(function (p) { return p.featured; });
     if (!fav.length) fav = items.filter(function (p) { return !p.season; });
@@ -265,7 +282,8 @@
           (p.customText ? "your custom text, " : "") + "shipping address and payment on the next page.</p>";
       } else {
         buy = '<a class="btn btn-buy" id="buy" href="' + mailto() + '">Email to order</a>' +
-          '<p class="fine">Online checkout is coming soon. This opens an email with your choices filled in, and we\'ll reply with payment details.</p>';
+          '<p class="fine">Online checkout is coming soon. This opens an email with your choices filled in, and we\'ll reply with payment details.' +
+          (contactLines().length ? " You can also call or text " + contactLines().join(" or ") + "." : "") + "</p>";
       }
 
       root.innerHTML = '<div class="wrap">' +
@@ -310,6 +328,7 @@
       else if (k === "free") el.textContent = Number(shop.freeShippingOver) > 0 ? "Orders over " + money(shop.freeShippingOver) + " ship free." : "";
       else if (k === "make") el.textContent = shop.makeTime || "a few days";
       else if (k === "email") { el.textContent = shop.email; el.href = "mailto:" + shop.email; }
+      else if (k === "contacts") { var c = contactLines(); if (c.length) el.innerHTML = " Or call or text " + c.join(" or ") + "."; }
     });
   };
   pages.about = pages.shipping;
@@ -318,7 +337,7 @@
   var page = document.body.getAttribute("data-page");
   Promise.all([load("content/shop.json"), load("content/products.json")]).then(function (r) {
     shop = r[0] || {};
-    shop.name = shop.name || "Where the Lilys Grow";
+    shop.name = shop.name || "Where the Lily's Grow";
     var key = shop.season && shop.season.key;
     seasonKey = key && key !== "off" && SEASONS[key] ? key : "";
     all = asList((r[1] || {}).products).map(prepare);

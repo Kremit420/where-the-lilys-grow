@@ -43,7 +43,7 @@
       "hidden": false,
       "mock": {
         "type": "tee",
-        "text": "where the lilys grow"
+        "text": "where the lily's grow"
       }
     },
     {
@@ -608,11 +608,129 @@
       "hidden": false,
       "mock": {
         "type": "tote",
-        "text": "where the lilys grow"
+        "text": "where the lily's grow"
       }
     },
     {
-      "name": "Holly Jolly Lilys Tee",
+      "name": "Lily Welcome Garden Flag",
+      "category": "flags",
+      "season": "none",
+      "price": 20,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Cream",
+          "hex": "#F4EEDC",
+          "photo": ""
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        },
+        {
+          "name": "Blush",
+          "hex": "#F1C9D0",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "A garden flag for the porch or flower bed, printed on both sides.",
+      "details": [
+        "12 x 18 in. garden size",
+        "Printed on both sides",
+        "Flag stand not included"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "flag",
+        "text": "welcome"
+      }
+    },
+    {
+      "name": "Custom Name Key Chain",
+      "category": "keychains",
+      "season": "none",
+      "price": 10,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Blush",
+          "hex": "#F1C9D0",
+          "photo": ""
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "Name or word (up to 10 letters)",
+      "description": "A sturdy key chain with any name or word you like.",
+      "details": [
+        "About 2 x 3 in.",
+        "Metal ring included"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "keychain",
+        "text": "Lily"
+      }
+    },
+    {
+      "name": "Personalized Sippy Cup",
+      "category": "cups",
+      "season": "none",
+      "price": 16,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Pink",
+          "hex": "#F4C7D0",
+          "photo": ""
+        },
+        {
+          "name": "Blue",
+          "hex": "#CFE0EC",
+          "photo": ""
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "12 oz"
+      ],
+      "customText": "Child's name",
+      "description": "A spill-proof sippy cup with your little one's name on it.",
+      "details": [
+        "BPA-free",
+        "Two easy-grip handles",
+        "Hand wash to keep the name looking new"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "sippy",
+        "text": "Noah"
+      }
+    },
+    {
+      "name": "Holly Jolly Lily's Tee",
       "category": "shirts",
       "season": "christmas",
       "price": 26,

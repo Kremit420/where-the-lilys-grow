@@ -1,4 +1,4 @@
-# Where the Lilys Grow
+# Where the Lily's Grow
 
 The shop website. Plain HTML, CSS and JavaScript, with no build step.
 

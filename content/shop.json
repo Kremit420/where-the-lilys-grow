@@ -1,8 +1,19 @@
 {
-  "name": "Where the Lilys Grow",
+  "name": "Where the Lily's Grow",
   "preview": true,
-  "email": "hello@example.com",
-  "facebook": "https://facebook.com/",
+  "email": "valerielee703@gmail.com",
+  "contacts": [
+    {
+      "name": "Michell Asher",
+      "phone": "606-391-8799"
+    },
+    {
+      "name": "Valerie Brown",
+      "phone": "606-261-1813"
+    }
+  ],
+  "facebook": "https://www.facebook.com/search/top?q=Where%20the%20Lily%27s%20Grow",
+  "facebookName": "@Where the Lily's Grow",
   "instagram": "",
   "shippingFlat": 6,
   "freeShippingOver": 75,
