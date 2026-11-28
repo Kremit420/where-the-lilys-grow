@@ -43,7 +43,7 @@
       "hidden": false,
       "mock": {
         "type": "tee",
-        "text": "where the lilies grow"
+        "text": "where the lilys grow"
       }
     },
     {
@@ -424,7 +424,7 @@
       }
     },
     {
-      "name": "Holly Jolly Lilies Tee",
+      "name": "Holly Jolly Lilys Tee",
       "category": "shirts",
       "season": "christmas",
       "price": 26,

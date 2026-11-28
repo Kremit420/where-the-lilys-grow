@@ -1,4 +1,4 @@
-/* Where the Lilies Grow: loads content/shop.json + content/products.json and builds each page. */
+/* Where the Lilys Grow: loads content/shop.json + content/products.json and builds each page. */
 (function () {
   var CATEGORIES = [
     { key: "shirts", name: "Shirts" },
@@ -316,7 +316,7 @@
   var page = document.body.getAttribute("data-page");
   Promise.all([load("content/shop.json"), load("content/products.json")]).then(function (r) {
     shop = r[0] || {};
-    shop.name = shop.name || "Where the Lilies Grow";
+    shop.name = shop.name || "Where the Lilys Grow";
     var key = shop.season && shop.season.key;
     seasonKey = key && key !== "off" && SEASONS[key] ? key : "";
     all = asList((r[1] || {}).products).map(prepare);

@@ -126,7 +126,7 @@
       return '<g transform="rotate(-4 200 200)"><rect x="40" y="118" width="320" height="164" rx="16" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3"/>' +
         '<rect x="52" y="130" width="296" height="140" rx="10" fill="none" stroke="#D9577F" stroke-width="3"/>' +
         holes +
-        word("where the lilies grow", 200, 160, 15, "#D9577F") +
+        word("where the lilys grow", 200, 160, 15, "#D9577F") +
         lily(84, 216, 0.3, "#D9577F", "#7A5A12") +
         word(m.text, 222, 236, fitSize(m.text, 60, 5), "#22352C", "Figtree, Arial, sans-serif").replace("<text ", '<text font-weight="800" letter-spacing="3" ') +
         "</g>";
