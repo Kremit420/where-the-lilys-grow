@@ -1,0 +1,16 @@
+{
+  "name": "Where the Lilies Grow",
+  "preview": true,
+  "email": "hello@example.com",
+  "facebook": "https://facebook.com/",
+  "instagram": "",
+  "shippingFlat": 6,
+  "freeShippingOver": 75,
+  "makeTime": "3–5 business days",
+  "season": {
+    "key": "christmas",
+    "title": "The Christmas drop is here",
+    "blurb": "Holiday shirts, cocoa mugs and plates for the whole family. Made in small batches, so once they're gone, they're gone.",
+    "note": "Order by December 15 to have it before Christmas."
+  }
+}

@@ -1,0 +1,607 @@
+{
+  "products": [
+    {
+      "name": "Lily Field Tee",
+      "category": "shirts",
+      "season": "none",
+      "price": 25,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Heather pink",
+          "hex": "#EBBCC6",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "Our signature lily, pressed on a soft, lightweight tee that gets better every wash.",
+      "details": [
+        "100% ring-spun cotton",
+        "Unisex fit, true to size",
+        "Wash cold inside out, tumble dry low"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tee",
+        "text": "where the lilies grow"
+      }
+    },
+    {
+      "name": "Grow Where You're Planted Tee",
+      "category": "shirts",
+      "season": "none",
+      "price": 25,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#2B2B2B",
+          "photo": ""
+        },
+        {
+          "name": "Natural",
+          "hex": "#EEE7D8",
+          "photo": ""
+        },
+        {
+          "name": "Moss",
+          "hex": "#55715A",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "A little reminder for the days that need one.",
+      "details": [
+        "100% ring-spun cotton",
+        "Unisex fit, true to size"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tee",
+        "text": "grow where you're planted"
+      }
+    },
+    {
+      "name": "Mama in Bloom Tee",
+      "category": "shirts",
+      "season": "none",
+      "price": 27,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Dusty rose",
+          "hex": "#CD95A1",
+          "photo": ""
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "For the mama who keeps everything growing.",
+      "details": [
+        "Cotton-poly blend, extra soft",
+        "Relaxed women's fit, size up for oversized"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tee",
+        "text": "mama in bloom"
+      }
+    },
+    {
+      "name": "Garden Club Hoodie",
+      "category": "hoodies",
+      "season": "none",
+      "price": 45,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Moss",
+          "hex": "#55715A",
+          "photo": ""
+        },
+        {
+          "name": "Dusty rose",
+          "hex": "#CD95A1",
+          "photo": ""
+        },
+        {
+          "name": "Oatmeal",
+          "hex": "#DDD4C4",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "Heavyweight and cozy, with a front pocket big enough for seed packets.",
+      "details": [
+        "8 oz fleece, brushed inside",
+        "Unisex fit",
+        "Wash cold, hang dry to keep the print crisp"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "hoodie",
+        "text": "garden club"
+      }
+    },
+    {
+      "name": "Lily Pad Crewneck",
+      "category": "hoodies",
+      "season": "none",
+      "price": 40,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        },
+        {
+          "name": "Black",
+          "hex": "#2B2B2B",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "A classic crewneck sweatshirt with a small lily over the heart.",
+      "details": [
+        "Midweight fleece",
+        "Unisex fit"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "crew",
+        "text": ""
+      }
+    },
+    {
+      "name": "Morning Bloom Mug",
+      "category": "mugs",
+      "season": "none",
+      "price": 18,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Black",
+          "hex": "#2B2B2B",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "11 oz",
+        "15 oz"
+      ],
+      "customText": "",
+      "description": "Glossy ceramic mug for slow mornings and second cups.",
+      "details": [
+        "Ceramic, dishwasher and microwave safe",
+        "Printed design wraps both sides"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "mug",
+        "text": "morning bloom"
+      }
+    },
+    {
+      "name": "Coffee & Flowers Mug",
+      "category": "mugs",
+      "season": "none",
+      "price": 18,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "11 oz",
+        "15 oz"
+      ],
+      "customText": "",
+      "description": "Two of life's best things, on one mug.",
+      "details": [
+        "Ceramic, dishwasher and microwave safe"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "mug",
+        "text": "coffee & flowers"
+      }
+    },
+    {
+      "name": "Lily 20 oz Tumbler",
+      "category": "cups",
+      "season": "none",
+      "price": 28,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Blush",
+          "hex": "#F1C9D0",
+          "photo": ""
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "Insulated stainless tumbler with a slide lid and straw. Keeps iced tea cold all afternoon.",
+      "details": [
+        "20 oz, double-wall stainless steel",
+        "Lid and straw included",
+        "Hand wash only"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tumbler",
+        "text": "bloom"
+      }
+    },
+    {
+      "name": "Little Sprout Kids' Cup",
+      "category": "cups",
+      "season": "none",
+      "price": 16,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Blush",
+          "hex": "#F1C9D0",
+          "photo": ""
+        },
+        {
+          "name": "Sky",
+          "hex": "#BBD3E0",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "Child's name (up to 10 letters)",
+      "description": "A spill-proof 12 oz cup with your little one's name on it.",
+      "details": [
+        "12 oz, BPA-free",
+        "Lid and straw included",
+        "Personalized with any name"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tumbler",
+        "text": "Ava"
+      }
+    },
+    {
+      "name": "Custom Name Plate",
+      "category": "plates",
+      "season": "none",
+      "price": 22,
+      "featured": true,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Blush",
+          "hex": "#F1C9D0",
+          "photo": ""
+        },
+        {
+          "name": "Sage",
+          "hex": "#A9BFA4",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "Name or saying (up to 8 letters)",
+      "description": "A front license plate with any name or short saying you like.",
+      "details": [
+        "Aluminum, standard 6 × 12 in. car size",
+        "Pre-drilled holes",
+        "Weather and fade resistant"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "plate",
+        "text": "LILY"
+      }
+    },
+    {
+      "name": "Lily Lane Plate",
+      "category": "plates",
+      "season": "none",
+      "price": 20,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "Our lily design on a front plate for the car, the shed or the garden gate.",
+      "details": [
+        "Aluminum, standard 6 × 12 in. car size",
+        "Pre-drilled holes"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "plate",
+        "text": "LILY LN"
+      }
+    },
+    {
+      "name": "Holly Jolly Lilies Tee",
+      "category": "shirts",
+      "season": "christmas",
+      "price": 26,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Cranberry",
+          "hex": "#A6333C",
+          "photo": ""
+        },
+        {
+          "name": "Evergreen",
+          "hex": "#2F5D45",
+          "photo": ""
+        },
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "Our lily dressed up for the holidays.",
+      "details": [
+        "100% ring-spun cotton",
+        "Unisex fit"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tee",
+        "text": "holly jolly"
+      }
+    },
+    {
+      "name": "Merry & Bright Hoodie",
+      "category": "hoodies",
+      "season": "christmas",
+      "price": 46,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Evergreen",
+          "hex": "#2F5D45",
+          "photo": ""
+        },
+        {
+          "name": "Cranberry",
+          "hex": "#A6333C",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "The one you'll wear to every Christmas thing this year.",
+      "details": [
+        "8 oz fleece, brushed inside",
+        "Unisex fit"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "hoodie",
+        "text": "merry & bright"
+      }
+    },
+    {
+      "name": "Cocoa Season Mug",
+      "category": "mugs",
+      "season": "christmas",
+      "price": 19,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        },
+        {
+          "name": "Cranberry",
+          "hex": "#A6333C",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "15 oz"
+      ],
+      "customText": "",
+      "description": "Big enough for cocoa and all the marshmallows.",
+      "details": [
+        "Ceramic, dishwasher and microwave safe"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "mug",
+        "text": "cocoa season"
+      }
+    },
+    {
+      "name": "North Pole Plate",
+      "category": "plates",
+      "season": "christmas",
+      "price": 22,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#FFFFFF",
+          "photo": ""
+        }
+      ],
+      "sizes": [],
+      "customText": "",
+      "description": "A festive front plate for the holiday season.",
+      "details": [
+        "Aluminum, standard 6 × 12 in. car size"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "plate",
+        "text": "N POLE"
+      }
+    },
+    {
+      "name": "Be Mine Tee",
+      "category": "shirts",
+      "season": "valentines",
+      "price": 25,
+      "featured": false,
+      "photos": [],
+      "colors": [
+        {
+          "name": "Heather pink",
+          "hex": "#EBBCC6",
+          "photo": ""
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "customText": "",
+      "description": "A sweet Valentine's tee.",
+      "details": [
+        "100% ring-spun cotton"
+      ],
+      "buyLink": "",
+      "hidden": false,
+      "mock": {
+        "type": "tee",
+        "text": "be mine"
+      }
+    }
+  ]
+}

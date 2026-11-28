@@ -1,0 +1,198 @@
+# Pages CMS editor setup (https://pagescms.org). This decides what the editing dashboard shows.
+media:
+  input: images
+  output: images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: products
+    label: Items for sale
+    type: file
+    path: content/products.json
+    format: json
+    fields:
+      - name: products
+        label: Items
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: Item name
+            type: string
+            required: true
+          - name: price
+            label: Price ($)
+            type: number
+            required: true
+            options:
+              min: 0
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - { name: shirts, label: Shirts }
+                - { name: hoodies, label: Hoodies & sweatshirts }
+                - { name: mugs, label: Mugs }
+                - { name: cups, label: Cups & tumblers }
+                - { name: plates, label: License plates }
+                - { name: other, label: Other }
+          - name: photos
+            label: Photos
+            description: The first photo is the one shown in the shop. Drag to reorder.
+            type: image
+            options:
+              multiple:
+                max: 8
+          - name: description
+            label: Description
+            type: text
+          - name: details
+            label: Details
+            description: Short facts like material, fit or care. Add each one separately.
+            type: string
+            list: true
+          - name: colors
+            label: Colors
+            description: Leave empty if the item only comes one way.
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.name}"
+            fields:
+              - name: name
+                label: Color name
+                type: string
+                required: true
+              - name: photo
+                label: Photo of this color (optional)
+                description: Shown when a buyer picks this color.
+                type: image
+              - name: hex
+                label: Color code (optional)
+                description: "Only used for the color dot and placeholder picture, like #A9BFA4. Leave blank if you are not sure."
+                type: string
+          - name: sizes
+            label: Sizes
+            description: Leave empty if there's only one size.
+            type: select
+            options:
+              multiple: true
+              values: [Youth XS, Youth S, Youth M, Youth L, Youth XL, XS, S, M, L, XL, 2XL, 3XL, 4XL, 5XL, 11 oz, 12 oz, 15 oz, 20 oz, 30 oz, 40 oz]
+          - name: customText
+            label: Ask the buyer to type something
+            description: For personalized items, like "Name to print (up to 10 letters)". Leave blank otherwise.
+            type: string
+          - name: season
+            label: Seasonal item?
+            description: Seasonal items only show while that season is switched on in Shop settings.
+            type: select
+            options:
+              values:
+                - { name: none, label: Not seasonal (always for sale) }
+                - { name: christmas, label: Christmas }
+                - { name: valentines, label: Valentine's Day }
+                - { name: easter, label: Easter }
+                - { name: mothers-day, label: Mother's Day }
+                - { name: fourth-of-july, label: Fourth of July }
+                - { name: back-to-school, label: Back to school }
+                - { name: fall, label: Fall }
+                - { name: halloween, label: Halloween }
+                - { name: thanksgiving, label: Thanksgiving }
+          - name: featured
+            label: Show on the home page
+            type: boolean
+          - name: hidden
+            label: Hide from the shop (sold out or not ready yet)
+            type: boolean
+          - name: buyLink
+            label: Payment link
+            description: Paste the Stripe payment link for this item. Leave blank and the button says "Email to order".
+            type: string
+          - name: mock
+            label: Placeholder picture
+            description: Only used while the item has no photos.
+            type: object
+            fields:
+              - name: type
+                label: Shape
+                type: select
+                options:
+                  values:
+                    - { name: tee, label: T-shirt }
+                    - { name: hoodie, label: Hoodie }
+                    - { name: crew, label: Sweatshirt }
+                    - { name: mug, label: Mug }
+                    - { name: tumbler, label: Tumbler }
+                    - { name: plate, label: License plate }
+              - name: text
+                label: Words on it
+                type: string
+
+  - name: shop
+    label: Shop settings
+    type: file
+    path: content/shop.json
+    format: json
+    fields:
+      - name: name
+        label: Shop name
+        type: string
+      - name: preview
+        label: Show the "this is a preview" strip
+        description: Turn off when the shop is open for real.
+        type: boolean
+      - name: email
+        label: Email for orders and questions
+        type: string
+      - name: facebook
+        label: Facebook page link
+        type: string
+      - name: instagram
+        label: Instagram link
+        type: string
+      - name: shippingFlat
+        label: Shipping price ($)
+        type: number
+      - name: freeShippingOver
+        label: Free shipping on orders over ($)
+        description: Set to 0 for no free shipping.
+        type: number
+      - name: makeTime
+        label: How long items take to make
+        type: string
+      - name: season
+        label: Current season
+        type: object
+        fields:
+          - name: key
+            label: Season that's on right now
+            type: select
+            options:
+              values:
+                - { name: "off", label: None (hide seasonal section) }
+                - { name: christmas, label: Christmas }
+                - { name: valentines, label: Valentine's Day }
+                - { name: easter, label: Easter }
+                - { name: mothers-day, label: Mother's Day }
+                - { name: fourth-of-july, label: Fourth of July }
+                - { name: back-to-school, label: Back to school }
+                - { name: fall, label: Fall }
+                - { name: halloween, label: Halloween }
+                - { name: thanksgiving, label: Thanksgiving }
+          - name: title
+            label: Seasonal headline
+            type: string
+          - name: blurb
+            label: Seasonal message
+            type: text
+          - name: note
+            label: Deadline or note
+            description: Like "Order by December 15 to have it before Christmas."
+            type: string
