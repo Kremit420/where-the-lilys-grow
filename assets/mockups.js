@@ -168,8 +168,8 @@
         word(m.text, 200, 314, fitSize(m.text, 21, 13), k.text, null, 13);
     },
     flag: function (c, k, m) {
-      return '<path d="M112 46V384M112 384 96 396M112 384 128 396" stroke="#3A3F3C" stroke-width="7" stroke-linecap="round"/>' +
-        '<path d="M108 54H306" stroke="#3A3F3C" stroke-width="7" stroke-linecap="round"/>' +
+      return '<path d="M112 46V384M112 384 96 396M112 384 128 396" stroke="#7C7F7D" stroke-width="7" stroke-linecap="round"/>' +
+        '<path d="M108 54H306" stroke="#7C7F7D" stroke-width="7" stroke-linecap="round"/>' +
         '<path d="M126 60H292V318L209 290 126 318Z" fill="' + c + '" stroke="' + k.edge + '" stroke-width="3" stroke-linejoin="round"/>' +
         '<path d="M126 74H292" stroke="' + k.line + '" stroke-width="3"/>' +
         lily(209, 158, 0.66, k.petal, k.heart) +

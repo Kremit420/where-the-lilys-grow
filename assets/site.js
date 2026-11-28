@@ -105,8 +105,25 @@
     var head = (shop.preview ? '<div class="preview-strip">Preview site. Items, prices and photos are placeholders.</div>' : "") +
       '<header class="site-head"><div class="wrap head-row">' +
       '<a class="brand" href="index.html" aria-label="' + esc(shop.name) + ', home">' + Mock.lily() + "<span>" + esc(shop.name) + "</span></a>" +
-      '<nav class="site-nav" aria-label="Main">' + nav + "</nav></div></header>";
+      '<nav class="site-nav" aria-label="Main">' + nav + "</nav>" +
+      '<button type="button" class="theme-toggle" id="theme-toggle">' +
+      '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>' +
+      '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>' +
+      "</button></div></header>";
     $("#head").innerHTML = head;
+    var toggle = $("#theme-toggle"), root = document.documentElement;
+    function labelToggle() {
+      var dark = root.getAttribute("data-theme") === "dark";
+      toggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+      toggle.title = dark ? "Light mode" : "Dark mode";
+    }
+    labelToggle();
+    toggle.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      labelToggle();
+    });
 
     var social = [];
     if (shop.facebook) social.push('Facebook <a href="' + esc(shop.facebook) + '">' + esc(shop.facebookName || "page") + "</a>");
