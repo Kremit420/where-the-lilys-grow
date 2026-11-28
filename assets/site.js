@@ -1,5 +1,12 @@
 /* Where the Lily's Grow: loads content/shop.json + content/products.json and builds each page. */
 (function () {
+  // The <head> of each page sets the theme before it paints. A browser can still hold a page saved before that
+  // existed (GitHub Pages lets browsers keep pages 10 minutes), so set it here too: dark unless the visitor chose light.
+  if (!document.documentElement.getAttribute("data-theme")) {
+    var savedTheme = "dark";
+    try { savedTheme = localStorage.getItem("theme") || "dark"; } catch (e) {}
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  }
   var CATEGORIES = [
     { key: "shirts", name: "Shirts" },
     { key: "hoodies", name: "Hoodies & sweatshirts" },
