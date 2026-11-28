@@ -277,3 +277,17 @@ a[href^="tel:"] { white-space: nowrap; }
 :root[data-theme="dark"] .theme-toggle .moon { display: none; }
 
 :root[data-theme="dark"] .btn-light { background: var(--moss); border-color: var(--moss); color: var(--pond); }
+
+/* Reviews on the item page */
+.reviews { padding-top: 56px; }
+.reviews-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin-bottom: 12px; }
+.reviews-head h2 { margin: 0; }
+.reviews-sum { margin: 0; color: var(--muted); }
+.reviews-sum strong { color: var(--moss); }
+.stars { color: var(--pollen); letter-spacing: 2px; font-size: 1.1rem; }
+.stars-off { opacity: .25; }
+.review-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.review { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+.review p { margin: .4em 0 0; }
+.review-by { font-size: .9rem; color: var(--muted); }
+.reviews-empty { color: var(--muted); }

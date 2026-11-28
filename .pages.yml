@@ -146,6 +146,48 @@ content:
                 label: Words on it
                 type: string
 
+  - name: reviews
+    label: Reviews
+    type: file
+    path: content/reviews.json
+    format: json
+    fields:
+      - name: reviews
+        label: Reviews
+        description: Nothing shows on the site until "Show on the site" is ticked. Leave spam, fake and abusive reviews unticked or delete them.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.rating} stars, {fields.name}: {fields.item}"
+        fields:
+          - name: show
+            label: Show on the site
+            type: boolean
+          - name: item
+            label: Item name
+            description: Type the item's name exactly as it is in Items.
+            type: string
+          - name: name
+            label: Customer's name, as it should appear
+            type: string
+          - name: rating
+            label: Stars
+            type: select
+            options:
+              values:
+                - { name: "5", label: 5 stars }
+                - { name: "4", label: 4 stars }
+                - { name: "3", label: 3 stars }
+                - { name: "2", label: 2 stars }
+                - { name: "1", label: 1 star }
+          - name: text
+            label: Review
+            type: text
+          - name: date
+            label: Date
+            type: date
+
   - name: about
     label: About page
     type: file

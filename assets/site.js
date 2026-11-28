@@ -52,7 +52,7 @@
     });
   }
 
-  var shop, all, seasonKey, about;
+  var shop, all, seasonKey, about, reviews = [];
 
   function prepare(p) {
     p.id = slug(p.name);
@@ -233,6 +233,41 @@
     draw();
   };
 
+  // ---------- reviews: only ones she has ticked "Show on the site" ----------
+  function stars(n) {
+    n = Math.max(0, Math.min(5, Math.round(Number(n) || 0)));
+    return '<span class="stars" role="img" aria-label="' + n + ' out of 5 stars">' +
+      '<span aria-hidden="true">' + "\u2605\u2605\u2605\u2605\u2605".slice(0, n) + '<span class="stars-off">' + "\u2605\u2605\u2605\u2605\u2605".slice(0, 5 - n) + "</span></span></span>";
+  }
+  function when(d) {
+    var t = d ? new Date(String(d) + "T12:00:00") : null;
+    return t && !isNaN(t) ? t.toLocaleDateString("en-US", { month: "long", year: "numeric" }) : "";
+  }
+  function drawReviews(p) {
+    var box = $("#reviews");
+    if (!box) return;
+    var list = reviews.filter(function (r) { return r && r.show && r.text && slug(r.item) === p.id; })
+      .sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); });
+    var ask = "mailto:" + encodeURIComponent(shop.email) + "?subject=" + encodeURIComponent("Review: " + p.name) +
+      "&body=" + encodeURIComponent("Item: " + p.name + "\nYour name, as you'd like it shown:\nStars (1 to 5):\nYour review:\n");
+    var head = '<div class="reviews-head"><h2>Reviews</h2>';
+    if (list.length) {
+      var avg = list.reduce(function (s, r) { return s + (Number(r.rating) || 0); }, 0) / list.length;
+      head += '<p class="reviews-sum">' + stars(avg) + " <strong>" + avg.toFixed(1) + "</strong> out of 5, from " +
+        list.length + (list.length === 1 ? " review" : " reviews") + "</p>";
+    }
+    head += "</div>";
+    var body = list.length
+      ? '<ul class="review-list">' + list.map(function (r) {
+          return '<li class="review">' + stars(r.rating) + "<p>" + esc(r.text).replace(/\n/g, "<br>") + "</p>" +
+            '<p class="review-by">' + esc(r.name || "A happy customer") + (when(r.date) ? ", " + when(r.date) : "") + "</p></li>";
+        }).join("") + "</ul>"
+      : '<p class="reviews-empty">No reviews yet. Ordered this one? We would love to hear how you like it.</p>';
+    box.innerHTML = '<div class="wrap">' + head + body +
+      '<p><a class="btn btn-outline" href="' + ask + '">Leave a review</a></p>' +
+      '<p class="fine">Reviews appear here once we have read them.</p></div>';
+  }
+
   pages.item = function () {
     var id = new URLSearchParams(location.search).get("id");
     var p = all.filter(function (x) { return x.id === id; })[0];
@@ -331,6 +366,8 @@
     });
     draw();
 
+    drawReviews(p);
+
     var more = all.filter(function (x) { return visible(x) && x.category === p.category && x.id !== p.id; }).slice(0, 4);
     var m = $("#more");
     if (more.length) {
@@ -369,9 +406,11 @@
   // ---------- boot ----------
   var page = document.body.getAttribute("data-page");
   Promise.all([load("content/shop.json"), load("content/products.json"),
-    page === "about" ? load("content/about.json").catch(function () { return {}; }) : null]).then(function (r) {
+    page === "about" ? load("content/about.json").catch(function () { return {}; }) : null,
+    page === "item" ? load("content/reviews.json").catch(function () { return {}; }) : null]).then(function (r) {
     shop = r[0] || {};
     about = r[2] || {};
+    reviews = asList((r[3] || {}).reviews);
     shop.name = shop.name || "Where the Lily's Grow";
     var key = shop.season && shop.season.key;
     seasonKey = key && key !== "off" && SEASONS[key] ? key : "";
